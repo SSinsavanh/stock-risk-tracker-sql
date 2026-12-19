@@ -23,3 +23,5 @@ Investors and lenders look beyond returns to how much risk was taken to earn the
 **Data:** Yahoo Finance daily adjusted closing prices (period to be confirmed when data is loaded).
 
 *Data and queries coming soon.* :)
+
+*ps. I compared the stock prices of Nvidia and AMD for my financial management class in the Fall semester of 2025. I mainly used Excel to create graphs and analyzed what I found from Yahoo. This time, I bring my old school project, using SQL to show how it works.* Can't wait to see the result!
