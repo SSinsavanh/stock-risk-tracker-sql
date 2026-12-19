@@ -11,7 +11,7 @@ This project uses SQL window functions to measure the returns and risk of two se
 - How volatile was each stock compared with the market?
 
 ## SQL concepts practices 
-- 'LAG()' for daily returns
+- `LAG()` for daily returns
 - `AVG() OVER (...)` for moving averages
 - `MAX() OVER (...)` for running peaks and drawdown
 - `RANK()` with `PARTITION BY` to rank days within each stock
